@@ -1,5 +1,7 @@
 Highlight is a Static Site Generator built with Python (the logic and site building) and Node.js (for CSS). It was built to help you _highlight_ the right parts of your work experience to the right people. 
 
+Thanks to Github Pages you can host the resulting static files for free to aid your job search.
+
 ## The top-down view:
 * Sitewide management using Markdown
 * Sitewide bio, site data, and target roles managed in YAML
