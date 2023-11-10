@@ -6,4 +6,5 @@ Welcome to the documentation wiki for Highlight! The README.md contains basic st
 
 1. [Project Overview](https://github.com/annedorko/highlight/wiki/Highlight:-The-Static-Site-Generator-for-Resumes)
 2. [Installation](https://github.com/annedorko/highlight/wiki/Installation)
+3. [Theme Customization](https://github.com/annedorko/highlight/wiki/Customizing-the-Theme)
 
