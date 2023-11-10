@@ -1,1 +1,1 @@
-Welcome to the highlight wiki!
+Welcome to the Highlight wiki!
