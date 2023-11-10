@@ -22,7 +22,18 @@ npm install
 
 # 4. Install Python Packages
 
-Install Python package requirements. You can use pip, pipenv, or conda to install the requirements:
+Install Python package requirements. You can use pip, pipenv, or conda to install the requirements. There are npm commands available for this, or you can use the provided plain commands below.
+
+```
+npm run install-pip
+```
+```
+npm run install-pipenv
+```
+```
+npm run install-conda
+```
+
 
 ## pip
 
